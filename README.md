@@ -7,3 +7,5 @@ Writes honest cover letters from a resume summary and a job description: matchin
 Use the `/cover-letter-craft` command followed by the details the skill needs, or say "Write a cover letter for" or "Cover letter for this job".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
